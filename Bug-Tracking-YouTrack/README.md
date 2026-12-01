@@ -49,6 +49,7 @@
 #### 4. Kanban-доска
 
 Создана доска **QA Practice — Online Store**.
+![YouTrack Kanban Board](youtrack-kanban-board.jpg)
 
 Выполнено:
 - Настройка колонок по статусам задач.
@@ -91,6 +92,7 @@ The goal was to gain hands-on experience in creating and managing tasks, writing
 #### 1. Project Setup
 
 Created a training project named **Online Store — QA Practice** with the project ID `OSQA`.
+![YouTrack Kanban Board](youtrack-kanban-board.jpg)
 
 #### 2. Issue Management
 
