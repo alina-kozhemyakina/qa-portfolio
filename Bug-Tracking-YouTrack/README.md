@@ -35,6 +35,7 @@
 Для задачи с дефектом оформлены предварительные условия, шаги воспроизведения, фактический и ожидаемый результаты.
 
 Также изучены приоритеты, комментарии, история изменений и связи между задачами.
+![YouTrack Issue Links and Subtasks](youtrack-issue-links.jpg)
 
 #### 3. Работа со статусами
 
@@ -110,6 +111,7 @@ Created and configured the following issues:
 The bug report includes preconditions, reproduction steps, actual results, and expected results.
 
 Also explored issue priorities, comments, change history, and issue links.
+![YouTrack Issue Links and Subtasks](youtrack-issue-links.jpg)
 
 #### 3. Issue Workflow
 
