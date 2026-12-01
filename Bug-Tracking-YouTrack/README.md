@@ -1,102 +1,143 @@
 # Bug Tracking — YouTrack
 
-## Project Overview
+## 🇷🇺 Русская версия
 
-Educational project focused on practicing bug tracking and task management using YouTrack.
+### О проекте
 
-The project simulates a QA workflow for an online store, including bug reporting, task management, issue tracking, and Kanban board management.
+Учебный проект по работе с системой управления задачами и отслеживания дефектов **YouTrack**.
 
-## Objectives
+Цель проекта — получить практический опыт создания и ведения задач, оформления баг-репортов, управления статусами и организации работы QA-команды с помощью Kanban-доски.
 
-- Practice creating and managing issues.
-- Learn how to write structured bug reports.
-- Work with priorities and issue statuses.
-- Add comments and attachments to issues.
-- Create relationships between tasks and subtasks.
-- Use search queries and filters.
-- Create and configure a Kanban board.
-- Track issue progress through the QA workflow.
-
-## Tools
+### Инструменты
 
 - YouTrack
+- Kanban board
+- Issue tracking
 
-## Project Structure
+### Выполненные задачи
 
-The educational YouTrack project includes:
+#### 1. Создание проекта
 
-- **Project:** Online Store — QA Practice
-- **Project ID:** OSQA
-- **Board:** QA Practice — Online Store
-- **Board type:** Kanban
+Создан учебный проект **Online Store — QA Practice** с идентификатором `OSQA`.
 
-## Practiced Activities
+#### 2. Работа с задачами
 
-### 1. Bug Reporting
+В рамках проекта созданы и настроены следующие задачи:
 
-Created a sample bug report:
+| ID | Название | Тип |
+|---|---|---|
+| OSQA-1 | Пользователь не может войти с корректными данными | Ошибка |
+| OSQA-2 | Проверить отображение списка товаров | Задание |
+| Подзадача OSQA-2 | Проверить отображение цен товаров | Подзадача |
+| — | Проверка автоматического добавления на доску | Задание |
 
-- **Issue ID:** OSQA-1
-- **Title:** User cannot log in with valid credentials
-- **Priority:** Critical
-- **Status:** Verified
+Для задачи с дефектом оформлены предварительные условия, шаги воспроизведения, фактический и ожидаемый результаты.
 
-The bug report includes:
-- Preconditions
-- Steps to reproduce
-- Actual result
-- Expected result
-- Comments
-- Issue history
+Также изучены приоритеты, комментарии, история изменений и связи между задачами.
 
-### 2. Task Management
+#### 3. Работа со статусами
 
-Created tasks for practicing QA activities:
+На учебном примере смоделирован жизненный цикл дефекта:
 
-- Checking product catalog display
-- Checking product prices
-- Testing board configuration
+- Открыта
+- В обработке
+- Исправлена
+- Проверена
 
-Practiced different issue types, priorities, and statuses.
+Статусы изменялись вручную для имитации процесса исправления дефекта и его повторной проверки.
 
-### 3. Issue Relationships
+#### 4. Kanban-доска
 
-- Linked related issues.
-- Created a parent task and a subtask.
-- Explored different issue relationship types.
+Создана доска **QA Practice — Online Store**.
 
-### 4. Search and Filters
+Выполнено:
+- Настройка колонок по статусам задач.
+- Настройка фильтра по проекту `OSQA`.
+- Проверка отображения задач на доске.
+- Перемещение карточек между колонками с изменением статусов.
 
-Practiced searching and filtering issues using YouTrack query syntax.
+### Полученные навыки
 
-Example:
+- Создание проектов и задач в YouTrack.
+- Оформление баг-репортов.
+- Описание шагов воспроизведения и результатов.
+- Работа с типами задач и приоритетами.
+- Управление статусами и просмотр истории изменений.
+- Создание подзадач и связывание задач.
+- Настройка Kanban-досок и фильтров.
 
-`project: OSQA`
+### Примечание
 
-### 5. Kanban Board
+Проект является учебной практикой. Задачи и сценарии созданы для демонстрации навыков работы с YouTrack и не представляют собой опыт ведения реального коммерческого проекта.
 
-Created and configured a Kanban board with the following columns:
+---
+
+## 🇬🇧 English Version
+
+### About the Project
+
+A training project focused on using **YouTrack** for issue tracking and task management.
+
+The goal was to gain hands-on experience in creating and managing tasks, writing bug reports, handling issue statuses, and organizing QA workflows using a Kanban board.
+
+### Tools
+
+- YouTrack
+- Kanban board
+- Issue tracking
+
+### Tasks Completed
+
+#### 1. Project Setup
+
+Created a training project named **Online Store — QA Practice** with the project ID `OSQA`.
+
+#### 2. Issue Management
+
+Created and configured the following issues:
+
+| ID | Title | Type |
+|---|---|---|
+| OSQA-1 | User cannot log in with valid credentials | Bug |
+| OSQA-2 | Verify product list display | Task |
+| OSQA-2 subtask | Verify product price display | Subtask |
+| — | Verify automatic issue creation on the board | Task |
+
+The bug report includes preconditions, reproduction steps, actual results, and expected results.
+
+Also explored issue priorities, comments, change history, and issue links.
+
+#### 3. Issue Workflow
+
+Simulated a bug lifecycle using the following statuses:
 
 - Open
 - In Progress
 - Fixed
 - Verified
-- Registered
 
-Configured automatic issue filtering using a project query and practiced moving issues between columns.
+Statuses were changed manually to simulate the defect resolution and retesting process.
 
-## Key Skills Practiced
+#### 4. Kanban Board
 
-- Bug reporting
-- Issue tracking
-- Task management
-- Priority and status management
-- Working with subtasks and issue relationships
-- Search queries and filters
-- Kanban workflow management
+Created a board named **QA Practice — Online Store**.
 
-## Project Result
+Completed the following activities:
+- Configured board columns based on issue statuses.
+- Set up a filter for the `OSQA` project.
+- Checked how issues are displayed on the board.
+- Moved issue cards between columns and updated their statuses.
 
-Gained practical experience with YouTrack and the basic workflow of managing QA tasks and defects in a simulated online store project.
+### Skills Practiced
 
-**Note:** This is an educational project. All reported defects and testing scenarios are simulated.
+- Creating projects and issues in YouTrack.
+- Writing bug reports.
+- Documenting reproduction steps and test results.
+- Working with issue types and priorities.
+- Managing issue statuses and reviewing change history.
+- Creating subtasks and linking issues.
+- Configuring Kanban boards and filters.
+
+### Note
+
+This is a training project. All issues and scenarios were created for practice and to demonstrate YouTrack skills. They do not represent experience working on a real commercial project.
