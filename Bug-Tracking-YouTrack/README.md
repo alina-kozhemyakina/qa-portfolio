@@ -31,6 +31,7 @@
 | Подзадача OSQA-2 | Проверить отображение цен товаров | Подзадача |
 | — | Проверка автоматического добавления на доску | Задание |
 
+![YouTrack Bug Report — Part 1](youtrack-bug-report-1.jpg)
 Для задачи с дефектом оформлены предварительные условия, шаги воспроизведения, фактический и ожидаемый результаты.
 
 Также изучены приоритеты, комментарии, история изменений и связи между задачами.
@@ -105,6 +106,7 @@ Created and configured the following issues:
 | OSQA-2 subtask | Verify product price display | Subtask |
 | — | Verify automatic issue creation on the board | Task |
 
+![YouTrack Bug Report — Part 1](youtrack-bug-report-1.jpg)
 The bug report includes preconditions, reproduction steps, actual results, and expected results.
 
 Also explored issue priorities, comments, change history, and issue links.
